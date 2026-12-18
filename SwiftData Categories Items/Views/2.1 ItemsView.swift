@@ -80,7 +80,7 @@ struct ItemsView: View {
             } // toolbar
             // Add new item
             .sheet(isPresented: $showSheetAddItem) {
-                ItemEditor()
+                ItemEditor(categoryId: categoryId)
             }
             // Edit item
             .sheet(item: $editItem) { item in

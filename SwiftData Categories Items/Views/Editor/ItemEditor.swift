@@ -122,6 +122,9 @@ struct ItemEditor: View {
                     }
                     /// since we are fetching all categories in this view can we search for the category by name?
                 }
+                if let categoryId {
+                    category = searchCategoryByUUID(id: categoryId)
+                }
             }
             // Add new category
             .sheet(isPresented: $showSheetAddNewCategory) {
